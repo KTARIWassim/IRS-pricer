@@ -1,0 +1,6 @@
+swap_id,counterparty_a,counterparty_b,notional,fixed_rate,floating_spread,tenor_years,start_date,pay_frequency,day_count,direction
+IRS_001,TLF Leasing,BNA Bank,5000000,0.0875,0.0050,5,2023-06-15,semi_annual,ACT_365,pay_fixed
+IRS_002,TLF Leasing,BNA Bank,3000000,0.0850,0.0025,3,2023-09-01,quarterly,ACT_360,receive_fixed
+IRS_003,TLF Leasing,STB Bank,2000000,0.0900,0.0075,7,2024-01-15,annual,THIRTY_360,pay_fixed
+IRS_004,BNA Bank,External Fund,10000000,0.0860,0.0030,10,2023-03-01,semi_annual,ACT_365,pay_fixed
+IRS_005,TLF Leasing,BIAT Bank,4000000,0.0880,0.0040,5,2024-06-01,quarterly,ACT_360,receive_fixed
